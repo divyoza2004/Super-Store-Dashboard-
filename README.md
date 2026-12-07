@@ -91,3 +91,10 @@ Build a clean, interactive sales dashboard in Power BI Desktop using the Superst
 
 ## Final Output
 A two-page Power BI report: a dashboard page (KPI cards, bar charts, slicers, theme, filters) and a detail page (order data table).
+
+<img width="1060" height="594" alt="image" src="https://github.com/user-attachments/assets/572c3feb-654f-4a5f-8133-d31bf23ab2ef" /> <br>
+<img width="1074" height="591" alt="image" src="https://github.com/user-attachments/assets/2725135d-77d6-4700-841f-acbc56350476" /> <br> 
+<img width="1058" height="590" alt="image" src="https://github.com/user-attachments/assets/bd879715-1504-440c-9a2c-aa453c6e7ab8" />
+
+
+
